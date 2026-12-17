@@ -16,6 +16,7 @@ RUN apt-get update && \
       emacs-nox \
       host \
       jq \
+      yq \
       libcmph-dev \
       librdkafka-dev \
       libsystemd-dev \
